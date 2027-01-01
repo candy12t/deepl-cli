@@ -1,6 +1,6 @@
 module github.com/candy12t/deepl-cli
 
-go 1.21.3
+go 1.25.0
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.6
@@ -24,7 +24,7 @@ require (
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	golang.org/x/sys v0.2.0 // indirect
 	golang.org/x/term v0.0.0-20210503060354-a79de5458b56 // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 	gopkg.in/yaml.v3 v3.0.0 // indirect
 )
